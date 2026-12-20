@@ -1,0 +1,10 @@
+<resources>
+    <color name="bg">#FF101418</color>
+    <color name="panel">#FF1B2128</color>
+    <color name="text">#FFE8EDF2</color>
+    <color name="muted">#FF8A96A3</color>
+    <color name="accent">#FF2D8CFF</color>
+    <color name="stop">#FFE5484D</color>
+    <color name="ok">#FF30A46C</color>
+    <color name="warn">#FFF5A524</color>
+</resources>
